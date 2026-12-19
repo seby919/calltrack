@@ -1,0 +1,26 @@
+{
+  "name": "calltrack",
+  "version": "1.0.0",
+  "description": "CallTrack - call tracking and conversation intelligence API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "migrate": "node src/db/migrations.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "pg": "^8.23.1",
+    "twilio": "^6.4.1"
+  }
+}
